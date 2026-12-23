@@ -1,0 +1,3 @@
+"customer_type","total_orders","order_share_pct","total_units","gross_demand_inr","demand_share_pct","priced_aov_inr","cancelled_orders_pct","net_realized_rev_pct","cancelled_rev_pct","returned_rev_pct","failed_delivery_rev_pct","pending_rev_pct"
+"B2C",119460,99.34,115642,78001457.51,99.25,661.06,14.33,88.60,8.83,1.76,0.01,0.79
+"B2B",794,0.66,840,591220.79,0.75,701.33,8.31,93.05,5.38,1.01,0.00,0.56

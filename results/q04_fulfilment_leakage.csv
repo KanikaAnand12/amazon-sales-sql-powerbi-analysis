@@ -1,0 +1,5 @@
+"fulfilment","ship_service_level","sales_channel","total_orders","gross_demand_inr","cancelled_orders_pct","net_realized_rev_pct","cancelled_rev_pct","returned_rev_pct","failed_delivery_rev_pct","pending_rev_pct"
+"Amazon","Expedited","Amazon.in",82922,54285183.00,12.97,92.64,6.87,0.00,0.00,0.50
+"Merchant","Standard","Amazon.in",36376,24270527.30,17.54,79.68,13.14,5.67,0.04,1.46
+"Amazon","Standard","Amazon.in",956,36968.00,4.81,93.61,6.39,0.00,0.00,0.00
+"Amazon","Standard","Non-Amazon",124,NULL,0.81,NULL,NULL,NULL,NULL,NULL
